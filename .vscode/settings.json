@@ -1,0 +1,40 @@
+{
+    "layoutSaver.layout": {
+        "layout": {
+            "orientation": 0,
+            "groups": [
+                {
+                    "size": 740
+                },
+                {
+                    "size": 740,
+                    "groups": [
+                        {
+                            "size": 329
+                        },
+                        {
+                            "size": 330
+                        }
+                    ]
+                }
+            ]
+        },
+        "documents": [
+            {
+                "relativePath": "main.py",
+                "column": 1,
+                "pinned": false
+            },
+            {
+                "relativePath": "input.txt",
+                "column": 2,
+                "pinned": false
+            },
+            {
+                "relativePath": "output.txt",
+                "column": 3,
+                "pinned": false
+            }
+        ]
+    }
+}
